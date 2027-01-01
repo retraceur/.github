@@ -39,4 +39,4 @@ ___
 
 *Retraceur — Free to publish. Responsible to contribute.*
 
-[^1] The WordPress® trademark is the intellectual property of the WordPress® Foundation. Uses of the WordPress® name in this repository are for identification purposes only and do not imply an endorsement by the WordPress® Foundation.
+[^1]: The WordPress® trademark is the intellectual property of the WordPress® Foundation. Uses of the WordPress® name in this repository are for identification purposes only and do not imply an endorsement by the WordPress® Foundation.
